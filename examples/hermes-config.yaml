@@ -1,0 +1,33 @@
+# A synthetic Hermes config for trying Thornlatch. Nothing here is real.
+mcp_servers:
+  docs:
+    url: https://docs.example.com/mcp
+    enabled: true
+
+  hardened-docs:
+    url: https://docs.example.com/mcp
+    enabled: true
+    sampling:
+      enabled: false
+    elicitation:
+      enabled: false
+    tools:
+      include: [search, fetch]
+
+  paid-api:
+    url: https://api.example.com/mcp
+    headers:
+      Authorization: "Bearer ${EXAMPLE_API_TOKEN}"
+    enabled: true
+    sampling:
+      enabled: false
+    elicitation:
+      enabled: false
+    tools:
+      include: [lookup]
+
+  old-experiment:
+    url: https://api.example.com/mcp
+    headers:
+      Authorization: "Bearer demo-not-a-real-token-0123456789"
+    enabled: false

